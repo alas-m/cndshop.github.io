@@ -12,13 +12,13 @@
   var LEGAL = {
     brand: 'CND Shop',          // витрина
     operator: 'Malik Alasgar',  // продавец (физлицо)
-    address: 'Hindlova 1040/7, Prague 9, Czech Republic',
+    // address intentionally removed — not published on the site
     country: 'Czech Republic',  // режим права/потребителя, к которому адаптирован сайт
     ico: 'None — Seller is not a registered business (natural person)',
     vat: 'None — Seller is not a VAT payer',
     email: 'malikalasgar01@gmail.com',
     tg: '@cnddev',
-    domain: 'TBD',              // GitHub Pages URL — будет добавлен позже
+    domain: 'https://alas-m.github.io/cndshop.github.io/', // сменится, если добавишь custom domain
     host: 'GitHub Pages (GitHub, Inc.)'
   };
 

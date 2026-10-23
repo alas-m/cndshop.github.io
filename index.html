@@ -1,184 +1,249 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CND Shop — hand-built digital products</title>
-<meta name="description" content="Hand-built digital products by CND: OSINT engines, AI tooling, trading systems, web games. Buy direct — Telegram @cnddev.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0d13'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='bold' fill='%238b7bff' text-anchor='middle'%3ECND%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CND Shop — hand-built digital objects</title>
+  <meta name="description" content="CND Shop — a small atelier of hand-built software: OSINT engines, AI utilities, trading bots and custom builds. Full source, delivered through Telegram.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23130b10'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23f2605c' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
 
-<!-- ambient background -->
-<div class="bg-orb bg-orb--a" aria-hidden="true"></div>
-<div class="bg-orb bg-orb--b" aria-hidden="true"></div>
-<div class="noise" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-fill"></span></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
 
-<header class="site-header">
-  <div class="container header-inner">
-    <a class="brand" href="#top">
-      <span class="brand-glyph">▚</span>
-      <span class="brand-name">CND_SHOP</span><span class="cursor-block" aria-hidden="true">▊</span>
-    </a>
-    <nav class="header-nav" aria-label="Main">
-      <a href="#catalog" class="nav-link">CATALOG</a>
-      <a href="#services" class="nav-link">SERVICES</a>
-      <a href="#how" class="nav-link">HOW IT WORKS</a>
-      <a href="#faq" class="nav-link">FAQ</a>
-      <a class="btn btn--accent btn--small" data-tg href="https://t.me/cnddev" target="_blank" rel="noopener">
-        <span class="btn-label">@cnddev</span>
-        <span class="btn-label btn-label--clone" aria-hidden="true">@cnddev →</span>
+  <!-- surreal atmosphere: drifting colour fields + grain + a hairline grid -->
+  <div class="atmosphere" aria-hidden="true">
+    <span class="aurora aurora--rose"></span>
+    <span class="aurora aurora--lilac"></span>
+    <span class="aurora aurora--peach"></span>
+    <span class="grid-lines"></span>
+    <span class="grain"></span>
+    <span class="vignette"></span>
+  </div>
+
+  <a class="skip-link" href="#collection">Skip to the collection</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="CND Shop — home">
+        <span class="brand-glyph" aria-hidden="true"></span>
+        <span class="brand-name">CND<span class="brand-shop">/SHOP</span></span>
       </a>
-    </nav>
-  </div>
-</header>
-
-<main id="main">
-
-  <!-- ============ HERO ============ -->
-  <section class="hero">
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track" id="marquee-track"></div>
-    </div>
-    <div class="container hero-inner">
-      <p class="eyebrow mono">// CND SHOP <span class="dim">v1.0</span> — hand-built, no middlemen</p>
-      <h1 class="hero-title">Products built<br><span class="accent-text">by hand</span>, shipped direct.</h1>
-      <p class="hero-sub">
-        Search engines for the blind spots. AI tooling that runs on <em>your</em> machine.
-        Trading signal stacks. One web game with a saloon soul.
-        Everything here is real source code — pick it up, own it, run it yourself.
-      </p>
-      <div class="hero-cta-row">
-        <a class="btn btn--accent btn--large" href="#catalog">
-          <span class="btn-label">Browse the catalog</span>
-          <span class="btn-label btn-label--clone" aria-hidden="true">Browse the catalog ↓</span>
+      <nav class="header-nav" aria-label="Main">
+        <a class="nav-link mono" href="#collection">COLLECTION</a>
+        <a class="nav-link mono" href="#workbench">WORKBENCH</a>
+        <a class="nav-link mono" href="#faq">FAQ</a>
+        <a class="btn btn--accent btn--small magnetic" href="https://t.me/cnddev" target="_blank" rel="noopener">
+          <span class="btn-label">@cnddev</span>
+          <span class="btn-label btn-label--clone" aria-hidden="true">telegram ↗</span>
         </a>
-        <a class="btn btn--ghost btn--large" href="#services">
-          <span class="btn-label">Browse services</span>
-          <span class="btn-label btn-label--clone" aria-hidden="true">Browse services ↓</span>
-        </a>
-      </div>
-      <div class="hero-stats mono" id="hero-stats">
-        <span class="stat"><b class="stat-num">09</b> PRODUCTS</span>
-        <span class="stat"><b class="stat-num">SRC</b> DELIVERY</span>
-        <span class="stat"><b class="stat-num">1:1</b> SUPPORT</span>
-      </div>
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <!-- ============ CATALOG ============ -->
-  <section id="catalog" class="section">
-    <div class="container">
-      <div class="section-head">
-        <h2 class="section-title">Catalog<span class="mono dim">/</span></h2>
-        <p class="mono dim section-note">// click a category to filter</p>
-      </div>
+  <main id="top">
 
-      <div class="filters" id="filters" role="group" aria-label="Filter products by category"></div>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
 
-      <div class="grid" id="grid"></div>
-    </div>
-  </section>
+        <div class="hero-copy">
+          <div class="eyebrow mono" data-rise>
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            atelier cnd · mmxxvi · digital objects
+          </div>
 
-  <!-- ============ SERVICES ============ -->
-  <section id="services" class="section section--alt">
-    <div class="container">
-      <div class="section-head">
-        <h2 class="section-title">Services<span class="mono dim">/</span></h2>
-        <p class="mono dim section-note">// custom work, quoted upfront</p>
-      </div>
-      <div class="svc-grid" id="services-grid"></div>
-    </div>
-  </section>
+          <h1 class="hero-title">
+            <span class="line-mask"><span class="line-inner">Objects of</span></span>
+            <span class="line-mask"><span class="line-inner"><em>quiet</em> power.</span></span>
+          </h1>
 
-  <!-- ============ HOW IT WORKS ============ -->
-  <section id="how" class="section section--alt">
-    <div class="container">
-      <div class="section-head">
-        <h2 class="section-title">How it works<span class="mono dim">/</span></h2>
-      </div>
-      <div class="steps">
-        <div class="step" data-reveal>
-          <div class="step-num mono">01</div>
-          <h3 class="step-title">Pick a product</h3>
-          <p class="step-text">Open the card, check the stack and the price. Everything ships as full source with docs.</p>
+          <p class="hero-sub" data-rise>
+            A small atelier of hand-built software — engines, bots and tools made one at a
+            time, shipped with their full source. <em>Nothing resold, nothing templated.</em>
+          </p>
+
+          <div class="hero-actions" data-rise>
+            <a class="btn btn--accent btn--large magnetic" href="#collection">
+              <span class="btn-label">Enter the collection</span>
+              <span class="btn-label btn-label--clone" aria-hidden="true">nine objects →</span>
+            </a>
+            <a class="btn btn--ghost btn--large magnetic" href="#workbench">
+              <span class="btn-label">Commission a piece</span>
+              <span class="btn-label btn-label--clone" aria-hidden="true">from $60 →</span>
+            </a>
+          </div>
+
+          <dl class="hero-meta mono" data-rise>
+            <div><dt>objects</dt><dd><span data-count data-to="9" data-pad="2">00</span></dd></div>
+            <div><dt>disciplines</dt><dd><span data-count data-to="5" data-pad="2">00</span></dd></div>
+            <div><dt>source</dt><dd>100<small>%</small></dd></div>
+          </dl>
         </div>
-        <div class="step" data-reveal>
-          <div class="step-num mono">02</div>
-          <h3 class="step-title">Write to @cnddev</h3>
-          <p class="step-text">One click opens Telegram with the product prefilled — no forms, no emails, no checkout theater.</p>
+
+        <figure class="altar" data-rise>
+          <div class="altar-halo" aria-hidden="true"></div>
+          <div class="altar-stage" id="artifact-stage" data-hairline data-hairline-theme="dark" tabindex="0"
+               role="img" aria-label="An isometric altar holding three units beneath a floating ring. Move the pointer to choose a unit.">
+            <svg id="artifact-svg" viewBox="0 0 400 320" aria-hidden="true"></svg>
+          </div>
+          <figcaption class="altar-caption mono">
+            <span class="altar-name">hairline · the altar</span>
+            <span class="altar-read" id="artifact-read">rest</span>
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ============ COLLECTION ============ -->
+    <section class="section" id="collection">
+      <div class="container">
+        <header class="sec-head" data-rise>
+          <div class="sec-head-main">
+            <span class="sec-kicker mono">i. the collection</span>
+            <h2 class="sec-title">Nine objects, <em>finished</em>.</h2>
+          </div>
+          <p class="sec-note mono">press an object to open its sheet</p>
+        </header>
+
+        <div class="filters" id="filters" role="group" aria-label="Filter the collection" data-rise></div>
+
+        <div class="collection" id="collection-grid"><!-- tiles by app.js --></div>
+        <p class="collection-empty mono" id="collection-empty" hidden>nothing in this discipline yet.</p>
+      </div>
+    </section>
+
+    <!-- ============ WORKBENCH ============ -->
+    <section class="section section--veiled" id="workbench">
+      <div class="container">
+        <header class="sec-head" data-rise>
+          <div class="sec-head-main">
+            <span class="sec-kicker mono">ii. the workbench</span>
+            <h2 class="sec-title">Made to <em>your</em> measure.</h2>
+          </div>
+          <p class="sec-note mono">fixed quotes · agreed in telegram</p>
+        </header>
+
+        <div class="ledger" id="ledger"><!-- rows by app.js --></div>
+      </div>
+    </section>
+
+    <!-- ============ PROTOCOL ============ -->
+    <section class="section" id="protocol">
+      <div class="container">
+        <header class="sec-head" data-rise>
+          <div class="sec-head-main">
+            <span class="sec-kicker mono">iii. the protocol</span>
+            <h2 class="sec-title">Three <em>quiet</em> steps.</h2>
+          </div>
+        </header>
+
+        <ol class="protocol" data-rise>
+          <li class="proto">
+            <span class="proto-no mono">01</span>
+            <h3>Choose or describe</h3>
+            <p>Take an object from the collection, or describe the piece you need at the workbench.</p>
+          </li>
+          <li class="proto">
+            <span class="proto-no mono">02</span>
+            <h3>Settle it in Telegram</h3>
+            <p>Scope, price and date are fixed in conversation before any work begins. No forms, no accounts.</p>
+          </li>
+          <li class="proto">
+            <span class="proto-no mono">03</span>
+            <h3>Receive the source</h3>
+            <p>The build arrives with its complete source, deployment notes and support after delivery.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section--veiled" id="faq">
+      <div class="container container--narrow">
+        <header class="sec-head" data-rise>
+          <div class="sec-head-main">
+            <span class="sec-kicker mono">iv. questions</span>
+            <h2 class="sec-title">Before you <em>ask</em>.</h2>
+          </div>
+        </header>
+
+        <div class="faq" data-rise>
+          <details class="faq-item">
+            <summary>How is an object delivered?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-body"><p>Directly in Telegram — the source as an archive or a private repository, with deployment notes. Nothing sits behind an account on this site.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Do I receive the full source?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-body"><p>Yes. Every object is sold with all of its source. Audit it, modify it, run it on your own machines — no license servers, no phone-home.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Can an existing object be adapted?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-body"><p>That is what the workbench is for. Additions on top of any object are quoted individually, and usually cost less than a build from zero.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>What about refunds on digital objects?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-body"><p>EU consumer rules apply. For immediately delivered digital content the 14-day withdrawal right ends once delivery starts — you agree to this explicitly before payment. The full text lives in the <a href="refunds.html">refund policy</a>.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>How long does a custom piece take?<span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-body"><p>Small bots and tools: a few days. Full-stack products: one to three weeks depending on scope. The date is fixed in the Telegram deal before work starts.</p></div>
+          </details>
         </div>
-        <div class="step" data-reveal>
-          <div class="step-num mono">03</div>
-          <h3 class="step-title">Get the goods</h3>
-          <p class="step-text">Payment method agreed in chat. Then source, setup walkthrough and 1:1 answers while you deploy.</p>
-        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============ FAQ ============ -->
-  <section id="faq" class="section">
-    <div class="container container--narrow">
-      <div class="section-head">
-        <h2 class="section-title">FAQ<span class="mono dim">/</span></h2>
-      </div>
-      <div class="faq" data-reveal>
-        <details class="faq-item">
-          <summary>What exactly do I receive?<span class="faq-plus" aria-hidden="true"></span></summary>
-          <p>The full source code of the product, its README and setup notes. You own it — run it on your own hardware, extend it, resell your builds.</p>
-        </details>
-        <details class="faq-item">
-          <summary>How do I pay?<span class="faq-plus" aria-hidden="true"></span></summary>
-          <p>Agreed directly in Telegram. Crypto is preferred, other options are discussed case by case. No payment gateways, no fees, no middlemen.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Do you provide support?<span class="faq-plus" aria-hidden="true"></span></summary>
-          <p>Yes — 1:1 with me after purchase while you get it running. Custom modifications are quoted in chat.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Something not on the shelf?<span class="faq-plus" aria-hidden="true"></span></summary>
-          <p>I take custom builds across OSINT, trading tooling, AI pipelines and web games. Describe the idea in Telegram and we shape it.</p>
-        </details>
-      </div>
-    </div>
-  </section>
+  </main>
 
-</main>
-
-<footer class="site-footer">
-  <div class="container footer-inner">
-    <div class="footer-brand">
-      <span class="mono">CND_SHOP<span class="accent-text">.</span></span>
-      <p class="footer-note">Hand-built digital products.<br>No middlemen. No shelfware.</p>
+  <!-- ============ SPECIMEN SHEET (modal) ============ -->
+  <div class="spec" id="spec" role="dialog" aria-modal="true" aria-labelledby="spec-name" hidden>
+    <div class="spec-veil" data-spec-close></div>
+    <div class="spec-sheet" role="document">
+      <span class="spec-corner spec-corner--tl" aria-hidden="true"></span>
+      <span class="spec-corner spec-corner--tr" aria-hidden="true"></span>
+      <span class="spec-corner spec-corner--bl" aria-hidden="true"></span>
+      <span class="spec-corner spec-corner--br" aria-hidden="true"></span>
+      <button class="spec-close mono" type="button" data-spec-close aria-label="Close the sheet">esc ✕</button>
+      <div class="spec-body" id="spec-body"></div>
     </div>
-    <div class="footer-links mono">
-      <a data-tg href="https://t.me/cnddev" target="_blank" rel="noopener">@cnddev</a>
-      <a href="https://github.com/alas-m" target="_blank" rel="noopener">github</a>
-      <a href="https://alas-m.github.io/" target="_blank" rel="noopener">portfolio</a>
-    </div>
-    <p class="footer-copy mono dim">© <span data-year>2026</span> CND. built in Budapest ▮</p>
   </div>
-  <div class="container">
-    <nav class="footer-legal mono" aria-label="Legal">
-      <a href="terms.html">Terms</a>
-      <span aria-hidden="true">·</span>
-      <a href="privacy.html">Privacy</a>
-      <span aria-hidden="true">·</span>
-      <a href="refunds.html">Refund policy</a>
-      <span class="footer-legal-note">EU / Czech consumer rights apply — see each page.</span>
-    </nav>
-  </div>
-</footer>
 
-<script src="js/data.js"></script>
-<script src="js/legal.js"></script>
-<script src="js/app.js"></script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">CND<span class="footer-logo-shop">/SHOP</span></div>
+          <p class="footer-note">Hand-built digital objects. Every deal happens in Telegram — no carts, no accounts, no theatre.</p>
+        </div>
+        <nav class="footer-links mono" aria-label="Footer">
+          <a href="#collection">COLLECTION</a>
+          <a href="#workbench">WORKBENCH</a>
+          <a href="https://t.me/cnddev" target="_blank" rel="noopener">TELEGRAM ↗</a>
+        </nav>
+        <p class="footer-copy mono">© <span data-year>2026</span> CND ▮</p>
+      </div>
+      <div class="footer-legal mono">
+        <a href="terms.html">TERMS</a><span aria-hidden="true">/</span>
+        <a href="privacy.html">PRIVACY</a><span aria-hidden="true">/</span>
+        <a href="refunds.html">REFUNDS</a>
+        <span class="footer-legal-note">digital goods · full source · eu consumer rules apply</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/hairline.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/legal.js"></script>
+  <script src="js/artifact.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
