@@ -14,6 +14,7 @@ const SHOP = {
   products: [
     {
       id: 'noctis',
+      summary: "Search forums, pastes and logs with a self-hosted crawler and search API.",
       icon: 'fa-magnifying-glass',
       name: 'Noctis',
       cat: 'OSINT',
@@ -32,6 +33,7 @@ const SHOP = {
     },
     {
       id: 'noctis-grapher',
+      summary: "Map people, accounts and phone numbers on an interactive investigation canvas.",
       icon: 'fa-diagram-project',
       name: 'Noctis Grapher',
       cat: 'OSINT',
@@ -48,6 +50,7 @@ const SHOP = {
     },
     {
       id: 'blackwell',
+      summary: "Run private Telegram chat rooms with custom names and no public phone numbers.",
       icon: 'fa-comments',
       name: 'Blackwell',
       cat: 'TOOLS',
@@ -64,6 +67,7 @@ const SHOP = {
     },
     {
       id: 'mimesis',
+      summary: "Rewrite AI text using your own writing style. Runs locally, without API keys.",
       icon: 'fa-feather-pointed',
       name: 'Mimesis',
       cat: 'AI',
@@ -81,6 +85,7 @@ const SHOP = {
     },
     {
       id: 'aletheia-zero',
+      summary: "Check text for AI authorship with local RoBERTa classifiers and entropy scoring.",
       icon: 'fa-shield-halved',
       name: 'AletheiaZero',
       cat: 'AI',
@@ -97,6 +102,7 @@ const SHOP = {
     },
     {
       id: 'kataxis',
+      summary: "Turn news feeds into asset sentiment scores and trading alerts.",
       icon: 'fa-arrow-trend-up',
       name: 'Kataxis',
       cat: 'TRADING',
@@ -114,6 +120,7 @@ const SHOP = {
     },
     {
       id: 'polybot',
+      summary: "Monitor Polymarket prices, volume spikes and positions from a live dashboard.",
       icon: 'fa-chart-line',
       name: 'Polymarket Bot',
       cat: 'TRADING',
@@ -130,6 +137,7 @@ const SHOP = {
     },
     {
       id: 'phronesis',
+      summary: "Self-host a web chat for pi, with search, citations and session memory.",
       icon: 'fa-brain',
       name: 'Phronesis PI',
       cat: 'TOOLS',
@@ -156,6 +164,7 @@ const SHOP = {
     },
     {
       id: 'secretbaguette',
+      summary: "Host a social deduction game in private WebSocket rooms for 2–10 players.",
       icon: 'fa-dice',
       name: 'SecretBaguette',
       cat: 'GAME',

@@ -1,120 +1,353 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Terms of Service — CND Shop</title>
-<meta name="description" content="Terms of Service for CND Shop: sale of digital products and custom services, consumer rights, withdrawal, liability.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0d13'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='bold' fill='%23f2605c' text-anchor='middle'%3ECND%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-<a class="skip-link" href="#content">Skip to content</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#110d0f" />
+    <title>Terms of Service — CND SHOP</title>
+    <meta
+      name="description"
+      content="Terms of Service for CND Shop: sale of digital products and custom services, consumer rights, withdrawal, liability."
+    />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="lib/space-grotesk-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="lib/lenis.js" defer></script>
+    <script src="js/chrome.js" defer></script>
+    <script src="js/legal.js" defer></script>
+  </head>
+  <body>
+    <svg class="svg-defs" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="nav-goo">
+          <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur" />
+          <feColorMatrix
+            in="blur"
+            mode="matrix"
+            values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7"
+            result="goo"
+          />
+          <feBlend in="SourceGraphic" in2="goo" />
+        </filter>
+      </defs>
+    </svg>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="CND SHOP home">
+          <picture class="brand-symbol">
+            <source srcset="assets/logo-mark.webp" type="image/webp" />
+            <img src="assets/logo-mark.png" width="34" height="34" alt="" decoding="async" />
+          </picture>
+          <span class="brand-wordmark">CND<span class="brand-shop">SHOP</span></span>
+        </a>
+        <nav class="header-nav" aria-label="Legal documents">
+          <div class="nav-drop-stage" aria-hidden="true">
+            <span class="nav-drop-trail"></span>
+            <span class="nav-drop-main"></span>
+          </div>
+          <span class="nav-drop-sheen" aria-hidden="true"></span>
+          <a
+            class="nav-link is-active"
+            href="terms.html"
+            aria-label="Terms"
+            aria-current="page"
+            data-tooltip="Terms"
+          >
+            <svg class="icon nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7Z" />
+              <path d="M14 2v5h5" />
+              <path d="M9 13h6" />
+              <path d="M9 17h4" />
+            </svg>
+            <span class="nav-label-wrap"><span class="nav-label">Terms</span></span>
+          </a>
+          <a class="nav-link" href="privacy.html" aria-label="Privacy" data-tooltip="Privacy">
+            <svg class="icon nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2 4 5.5v6.5c0 5 3.4 9.4 8 10.5 4.6-1.1 8-5.5 8-10.5V5.5Z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+            <span class="nav-label-wrap"><span class="nav-label">Privacy</span></span>
+          </a>
+          <a class="nav-link" href="refunds.html" aria-label="Refunds" data-tooltip="Refunds">
+            <svg class="icon nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+              <path d="M3 3v5h5" />
+            </svg>
+            <span class="nav-label-wrap"><span class="nav-label">Refunds</span></span>
+          </a>
+        </nav>
+        <a
+          class="contact-link"
+          href="https://t.me/cnddev"
+          target="_blank"
+          rel="noopener"
+          aria-label="Let’s talk on Telegram"
+        >
+          <span class="contact-label">Let’s talk</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 18 18 6M6 6h12v12" />
+          </svg>
+        </a>
+      </div>
+    </header>
+    <main id="content" class="legal-shell container">
+      <div class="legal-header">
+        <div class="legal-header-actions">
+          <a class="back-shop" href="index.html">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19 12H5m6-6-6 6 6 6" />
+            </svg>
+            Back to shop
+          </a>
+          <a
+            class="button button-primary legal-cta"
+            href="https://t.me/cnddev"
+            target="_blank"
+            rel="noopener"
+          >
+            Ask @cnddev
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 18 18 6M6 6h12v12" />
+            </svg>
+          </a>
+        </div>
+        <h1>Terms of Service</h1>
+        <p class="legal-meta">
+          Last updated: <span data-year>2026</span> · Applies to: CND Shop · Hosted on
+          <span data-legal="host"></span>
+        </p>
+      </div>
+      <div class="legal-grid">
+        <nav class="legal-toc" aria-label="Sections">
+          <span class="legal-toc-title">On this page</span>
+          <a href="#sec-1">1. Who we are</a>
+          <a href="#sec-2">2. Scope</a>
+          <a href="#sec-3">3. Products &amp; services</a>
+          <a href="#sec-4">4. Ordering &amp; delivery</a>
+          <a href="#sec-5">5. Price &amp; taxes</a>
+          <a href="#sec-6">6. License &amp; use</a>
+          <a href="#sec-7">7. Withdrawal &amp; refunds</a>
+          <a href="#sec-8">8. “As is” &amp; liability</a>
+          <a href="#sec-9">9. Disputes</a>
+          <a href="#sec-10">10. Governing law</a>
+          <a href="#sec-11">11. Changes &amp; contact</a>
+        </nav>
+        <div class="legal-body">
+          <div class="legal-note" lang="cs">
+            <p>
+              <strong>Shrnutí pro spotřebitele (ČR / EU):</strong> Tento obchod prodává digitální
+              obsah a služby. Spotřebitel má právo odstoupit od smlouvy do 14 dnů (zák. č.
+              89/2012 Sb., občanský zákoník, § 1829). U digitálního obsahu dodaného okamžitě toto
+              právo zaniká, pokud jste před započetím plnění výslovně souhlasili a byli jste
+              poučeni, že souhlasem právo na odstoupení zaniká (§ 1837 písm. l)). Podrobnosti viz
+              <a href="refunds.html">Refund policy</a>.
+            </p>
+          </div>
 
-<header class="site-header">
-  <div class="container header-inner">
-    <a class="brand" href="index.html">
-      <span class="brand-glyph" aria-hidden="true"></span>
-      <span class="brand-name">CND_SHOP</span>
-    </a>
-    <nav class="header-nav" aria-label="Main">
-      <a class="btn btn--accent btn--small" href="https://t.me/cnddev" target="_blank" rel="noopener">
-        <span class="btn-label">@cnddev</span>
-        <span class="btn-label btn-label--clone" aria-hidden="true">@cnddev →</span>
-      </a>
-    </nav>
-  </div>
-</header>
+          <h2 id="sec-1">1. Who we are</h2>
+          <div class="legal-box" id="seller">
+            <div class="row">
+              <span class="k">Seller</span
+              ><span class="v"
+                ><span data-legal="operator"></span> — brand “<span data-legal="brand"></span>”</span
+              >
+            </div>
+            <div class="row">
+              <span class="k">Reg. ID</span><span class="v"><span data-legal="ico"></span></span>
+            </div>
+            <div class="row">
+              <span class="k">VAT</span><span class="v"><span data-legal="vat"></span></span>
+            </div>
+            <div class="row">
+              <span class="k">Contact</span
+              ><span class="v"
+                ><span data-legal="email"></span> · Telegram <span data-legal="tg"></span
+              ></span>
+            </div>
+            <div class="row">
+              <span class="k">Website</span><span class="v"><span data-legal="domain"></span></span>
+            </div>
+          </div>
+          <p>
+            Identification duty under § 5 of Act No. 480/2004 Coll., on certain information society
+            services (CZ). The store is a static website hosted on <span data-legal="host"></span>;
+            no purchase is processed on this website — every order is agreed directly in the contact
+            channel above.
+          </p>
 
-<main id="content" class="legal">
-  <a class="back-shop" href="index.html">← back to the shop</a>
-  <h1>Terms of Service</h1>
-  <p class="legal-meta">Last updated: <span data-year>2026</span> · Applies to: CND Shop · Hosted on <span data-legal="host"></span></p>
+          <h2 id="sec-2">2. Scope</h2>
+          <p>
+            These Terms govern (a) the sale of <strong>digital products</strong> (source code,
+            documentation, tools) listed on this website, and (b) <strong>custom services</strong>
+            (development, research, analysis) ordered through the contact channel. You accept these
+            Terms when you place an order.
+          </p>
+          <p>
+            These Terms apply to <strong>consumers</strong> (natural persons acting outside their
+            trade or profession) and, where stated, to <strong>business customers</strong>. Nothing
+            in these Terms limits mandatory rights you have as a consumer under the law of your
+            country of residence within the EU/EEA.
+          </p>
 
-  <div class="legal-note" lang="cs">
-    <p><strong>Shrnutí pro spotřebitele (ČR / EU):</strong> Tento obchod prodává digitální obsah a služby. Spotřebitel má právo odstoupit od smlouvy do 14 dnů (zák. č. 89/2012 Sb., občanský zákoník, § 1829). U digitálního obsahu dodaného okamžitě toto právo zaniká, pokud jste před započetím plnění výslovně souhlasili a byli jste poučeni, že souhlasem právo na odstoupení zaniká (§ 1837 písm. l)). Podrobnosti viz <a href="refunds.html">Refund policy</a>.</p>
-  </div>
+          <h2 id="sec-3">3. Products and services</h2>
+          <ul>
+            <li>
+              <strong>Digital products</strong> are delivered as a download/transfer of source code
+              and included documentation after the price is agreed and paid. “Full source” means the
+              working code of the product itself, as described on its product page; third-party
+              components, assets, or services (e.g. Elasticsearch, hosting, API keys, Telegram) are
+              not included unless explicitly stated.
+            </li>
+            <li>
+              <strong>Custom services</strong> are quoted per project in the contact channel. Scope,
+              price, and delivery terms are agreed in writing (message history) before work starts
+              and are binding for that order.
+            </li>
+          </ul>
 
-  <h2>1. Who we are</h2>
-  <div class="legal-box" id="seller">
-    <div class="row"><span class="k">Seller</span><span class="v"><span data-legal="operator"></span> — brand “<span data-legal="brand"></span>”</span></div>
-    <div class="row"><span class="k">Reg. ID</span><span class="v"><span data-legal="ico"></span></span></div>
-    <div class="row"><span class="k">VAT</span><span class="v"><span data-legal="vat"></span></span></div>
-    <div class="row"><span class="k">Contact</span><span class="v"><span data-legal="email"></span> · Telegram <span data-legal="tg"></span></span></div>
-    <div class="row"><span class="k">Website</span><span class="v"><span data-legal="domain"></span></span></div>
-  </div>
-  <p>Identification duty under § 5 of Act No. 480/2004 Coll., on certain information society services (CZ). The store is a static website hosted on <span data-legal="host"></span>; no purchase is processed on this website — every order is agreed directly in the contact channel above.</p>
+          <h2 id="sec-4">4. Ordering, payment, delivery</h2>
+          <ul>
+            <li>
+              Orders are placed through the contact channel (Telegram) — a pre-filled message from a
+              product page is an <em>offer to purchase</em>; the contract is concluded when the
+              Seller confirms the order in that channel.
+            </li>
+            <li>
+              Payment methods are agreed per order (crypto is preferred). Prices are displayed in
+              USD.
+            </li>
+            <li>
+              Digital products are usually delivered within <strong>48 hours</strong> of confirmed
+              payment; custom work per the agreed schedule. Where the delivered item is digital
+              content supplied by electronic means, the contract is performed by starting delivery
+              immediately upon your request.
+            </li>
+          </ul>
 
-  <h2>2. Scope</h2>
-  <p>These Terms govern (a) the sale of <strong>digital products</strong> (source code, documentation, tools) listed on this website, and (b) <strong>custom services</strong> (development, research, analysis) ordered through the contact channel. You accept these Terms when you place an order.</p>
-  <p>These Terms apply to <strong>consumers</strong> (natural persons acting outside their trade or profession) and, where stated, to <strong>business customers</strong>. Nothing in these Terms limits mandatory rights you have as a consumer under the law of your country of residence within the EU/EEA.</p>
+          <h2 id="sec-5">5. Price and taxes</h2>
+          <p>
+            The price shown on the product page is the <strong>final total payable</strong> — it is
+            the total including all applicable taxes, or, where the Seller is not required to charge
+            VAT, a VAT-free total for a consumer. Where the Seller is required by law to charge VAT
+            (e.g. cross-border digital sales to EU consumers under the OSS scheme, once applicable
+            to the Seller), the VAT amount will be added and shown before payment.
+          </p>
 
-  <h2>3. Products and services</h2>
-  <ul>
-    <li><strong>Digital products</strong> are delivered as a download/transfer of source code and included documentation after the price is agreed and paid. “Full source” means the working code of the product itself, as described on its product page; third-party components, assets, or services (e.g. Elasticsearch, hosting, API keys, Telegram) are not included unless explicitly stated.</li>
-    <li><strong>Custom services</strong> are quoted per project in the contact channel. Scope, price, and delivery terms are agreed in writing (message history) before work starts and are binding for that order.</li>
-  </ul>
+          <h2 id="sec-6">6. License and lawful use</h2>
+          <ul>
+            <li>
+              On full payment you receive a <strong>non-exclusive, non-transferable license</strong>
+              to use, run, modify and deploy the delivered source code for your own lawful purposes,
+              including commercial use of your own resulting product, unless a separate written
+              agreement says otherwise.
+            </li>
+            <li>
+              You may not redistribute or resell the delivered code <em>as-is</em> as your own
+              product, or share it publicly, without the Seller’s written consent.
+            </li>
+            <li>
+              You are solely responsible for using any product in compliance with the laws of your
+              jurisdiction and with third-party terms (platforms, APIs, providers). The Seller does
+              not warrant that any product is lawful to use in every jurisdiction.
+            </li>
+            <li>You confirm you are at least <strong>18 years old</strong>.</li>
+          </ul>
 
-  <h2>4. Ordering, payment, delivery</h2>
-  <ul>
-    <li>Orders are placed through the contact channel (Telegram) — a pre-filled message from a product page is an <em>offer to purchase</em>; the contract is concluded when the Seller confirms the order in that channel.</li>
-    <li>Payment methods are agreed per order (crypto is preferred). Prices are displayed in USD.</li>
-    <li>Digital products are usually delivered within <strong>48 hours</strong> of confirmed payment; custom work per the agreed schedule. Where the delivered item is digital content supplied by electronic means, the contract is performed by starting delivery immediately upon your request.</li>
-  </ul>
+          <h2 id="sec-7">7. Withdrawal and refunds</h2>
+          <p>
+            Consumers have a statutory right to withdraw within 14 days, subject to the legal
+            exception for digital content delivered with your prior express consent (see the summary
+            above). <strong>Ready-made (shelf) digital products become non-refundable once delivered</strong>
+            — the files cannot be recalled, so no refunds are granted after delivery for change of
+            mind. <strong>Custom projects and services remain refundable</strong> as described in the
+            <a href="refunds.html">Refund policy</a>, which forms part of these Terms.
+          </p>
 
-  <h2>5. Price and taxes</h2>
-  <p>The price shown on the product page is the <strong>final total payable</strong> — it is the total including all applicable taxes, or, where the Seller is not required to charge VAT, a VAT-free total for a consumer. Where the Seller is required by law to charge VAT (e.g. cross-border digital sales to EU consumers under the OSS scheme, once applicable to the Seller), the VAT amount will be added and shown before payment.</p>
+          <h2 id="sec-8">8. “As is” and liability</h2>
+          <ul>
+            <li>
+              Digital products are delivered “as is”. The Seller gives no guarantee that a tool works
+              in every environment or keeps working after third-party changes (APIs, platforms).
+              Defective deliverables are remedied under the <a href="refunds.html">Refund policy</a>.
+            </li>
+            <li>
+              Nothing in these Terms excludes or limits liability that cannot be excluded or limited
+              by mandatory law (in particular liability for fraud, gross negligence or intentional
+              misconduct).
+            </li>
+            <li>
+              To the maximum extent permitted by law, the Seller is not liable for indirect or
+              consequential loss, lost profits, or losses from third-party services, in connection
+              with products sold under these Terms.
+            </li>
+          </ul>
 
-  <h2>6. License and lawful use</h2>
-  <ul>
-    <li>On full payment you receive a <strong>non-exclusive, non-transferable license</strong> to use, run, modify and deploy the delivered source code for your own lawful purposes, including commercial use of your own resulting product, unless a separate written agreement says otherwise.</li>
-    <li>You may not redistribute or resell the delivered code <em>as-is</em> as your own product, or share it publicly, without the Seller’s written consent.</li>
-    <li>You are solely responsible for using any product in compliance with the laws of your jurisdiction and with third-party terms (platforms, APIs, providers). The Seller does not warrant that any product is lawful to use in every jurisdiction.</li>
-    <li>You confirm you are at least <strong>18 years old</strong>.</li>
-  </ul>
+          <h2 id="sec-9">9. Disputes</h2>
+          <p>
+            EU consumers may use the European Commission’s
+            <strong>Online Dispute Resolution</strong> platform:
+            <a href="https://ec.europa.eu/consumers/odr" rel="noopener" target="_blank"
+              >ec.europa.eu/consumers/odr</a
+            >. Czech consumers may also contact the
+            <strong>Czech Trade Inspection Authority (Česká obchodní inspekce)</strong>,
+            <a href="https://www.coi.cz" rel="noopener" target="_blank">coi.cz</a>, for out-of-court
+            consumer dispute resolution. We will always try to resolve a complaint directly first —
+            write to <span data-legal="email"></span> or <span data-legal="tg"></span>.
+          </p>
 
-  <h2>7. Withdrawal and refunds</h2>
-  <p>Consumers have a statutory right to withdraw within 14 days, subject to the legal exception for digital content delivered with your prior express consent (see the summary above). <strong>Ready-made (shelf) digital products become non-refundable once delivered</strong> — the files cannot be recalled, so no refunds are granted after delivery for change of mind. <strong>Custom projects and services remain refundable</strong> as described in the <a href="refunds.html">Refund policy</a>, which forms part of these Terms.</p>
+          <h2 id="sec-10">10. Governing law</h2>
+          <p>
+            These Terms are governed by the laws of the <span data-legal="country"></span>, without
+            prejudice to mandatory consumer-protection provisions of the country where you reside as
+            a consumer in the EU/EEA. Courts of the <span data-legal="country"></span> have
+            jurisdiction, except where mandatory law grants you jurisdiction in your country of
+            residence.
+          </p>
 
-  <h2>8. “As is” and liability</h2>
-  <ul>
-    <li>Digital products are delivered “as is”. The Seller gives no guarantee that a tool works in every environment or keeps working after third-party changes (APIs, platforms). Defective deliverables are remedied under the <a href="refunds.html">Refund policy</a>.</li>
-    <li>Nothing in these Terms excludes or limits liability that cannot be excluded or limited by mandatory law (in particular liability for fraud, gross negligence or intentional misconduct).</li>
-    <li>To the maximum extent permitted by law, the Seller is not liable for indirect or consequential loss, lost profits, or losses from third-party services, in connection with products sold under these Terms.</li>
-  </ul>
-
-  <h2>9. Disputes</h2>
-  <p>EU consumers may use the European Commission’s <strong>Online Dispute Resolution</strong> platform: <a href="https://ec.europa.eu/consumers/odr" rel="noopener" target="_blank">ec.europa.eu/consumers/odr</a>. Czech consumers may also contact the <strong>Czech Trade Inspection Authority (Česká obchodní inspekce)</strong>, <a href="https://www.coi.cz" rel="noopener" target="_blank">coi.cz</a>, for out-of-court consumer dispute resolution. We will always try to resolve a complaint directly first — write to <span data-legal="email"></span> or <span data-legal="tg"></span>.</p>
-
-  <h2>10. Governing law</h2>
-  <p>These Terms are governed by the laws of the <span data-legal="country"></span>, without prejudice to mandatory consumer-protection provisions of the country where you reside as a consumer in the EU/EEA. Courts of the <span data-legal="country"></span> have jurisdiction, except where mandatory law grants you jurisdiction in your country of residence.</p>
-
-  <h2>11. Changes and contact</h2>
-  <p>We may update these Terms; the “Last updated” date above always reflects the current version. Questions: <span data-legal="email"></span> · Telegram <span data-legal="tg"></span>.</p>
-</main>
-
-<footer class="site-footer">
-  <div class="container footer-inner">
-    <div class="footer-brand"><span class="mono">CND_SHOP<span class="accent-text">.</span></span></div>
-    <div class="footer-links mono">
-      <a href="https://t.me/cnddev" target="_blank" rel="noopener">@cnddev</a>
-      <a href="https://github.com/alas-m" target="_blank" rel="noopener">github</a>
-    </div>
-    <p class="footer-copy mono dim">© <span data-year>2026</span> CND</p>
-  </div>
-  <div class="container">
-    <nav class="footer-legal mono" aria-label="Legal">
-      <a href="terms.html">Terms</a><span aria-hidden="true">·</span>
-      <a href="privacy.html">Privacy</a><span aria-hidden="true">·</span>
-      <a href="refunds.html">Refund policy</a>
-      <a href="index.html" class="footer-legal-note">← back to shop</a>
-    </nav>
-  </div>
-</footer>
-
-<script src="js/legal.js"></script>
-</body>
+          <h2 id="sec-11">11. Changes and contact</h2>
+          <p>
+            We may update these Terms; the “Last updated” date above always reflects the current
+            version. Questions: <span data-legal="email"></span> · Telegram
+            <span data-legal="tg"></span>.
+          </p>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer container">
+      <div class="footer-top">
+        <a class="brand" href="index.html" aria-label="CND SHOP home">
+          <picture class="brand-symbol">
+            <source srcset="assets/logo-mark.webp" type="image/webp" />
+            <img src="assets/logo-mark.png" width="34" height="34" alt="" decoding="async" />
+          </picture>
+          <span class="brand-wordmark">CND<span class="brand-shop">SHOP</span></span>
+        </a>
+        <p>Independent software. Source included.</p>
+        <a class="text-link" href="https://t.me/cnddev" target="_blank" rel="noopener">
+          @cnddev
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 18 18 6M6 6h12v12" />
+          </svg>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> CND</span>
+        <nav aria-label="Legal">
+          <a href="terms.html" aria-current="page">Terms</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="refunds.html">Refunds</a>
+        </nav>
+        <a href="index.html">Back to shop →</a>
+      </div>
+    </footer>
+  </body>
 </html>

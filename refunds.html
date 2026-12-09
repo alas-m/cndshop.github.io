@@ -1,107 +1,304 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Refund Policy — CND Shop</title>
-<meta name="description" content="Refund and withdrawal policy for CND Shop: ready-made digital products are non-refundable after delivery; custom projects and services are refundable.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0d13'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='bold' fill='%23f2605c' text-anchor='middle'%3ECND%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-<a class="skip-link" href="#content">Skip to content</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#110d0f" />
+    <title>Refund Policy — CND SHOP</title>
+    <meta
+      name="description"
+      content="Refund and withdrawal policy for CND Shop: ready-made digital products are non-refundable after delivery; custom projects and services are refundable."
+    />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="lib/space-grotesk-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="lib/lenis.js" defer></script>
+    <script src="js/chrome.js" defer></script>
+    <script src="js/legal.js" defer></script>
+  </head>
+  <body>
+    <svg class="svg-defs" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="nav-goo">
+          <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur" />
+          <feColorMatrix
+            in="blur"
+            mode="matrix"
+            values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7"
+            result="goo"
+          />
+          <feBlend in="SourceGraphic" in2="goo" />
+        </filter>
+      </defs>
+    </svg>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="CND SHOP home">
+          <picture class="brand-symbol">
+            <source srcset="assets/logo-mark.webp" type="image/webp" />
+            <img src="assets/logo-mark.png" width="34" height="34" alt="" decoding="async" />
+          </picture>
+          <span class="brand-wordmark">CND<span class="brand-shop">SHOP</span></span>
+        </a>
+        <nav class="header-nav" aria-label="Legal documents">
+          <div class="nav-drop-stage" aria-hidden="true">
+            <span class="nav-drop-trail"></span>
+            <span class="nav-drop-main"></span>
+          </div>
+          <span class="nav-drop-sheen" aria-hidden="true"></span>
+          <a class="nav-link" href="terms.html" aria-label="Terms" data-tooltip="Terms">
+            <svg class="icon nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7Z" />
+              <path d="M14 2v5h5" />
+              <path d="M9 13h6" />
+              <path d="M9 17h4" />
+            </svg>
+            <span class="nav-label-wrap"><span class="nav-label">Terms</span></span>
+          </a>
+          <a class="nav-link" href="privacy.html" aria-label="Privacy" data-tooltip="Privacy">
+            <svg class="icon nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2 4 5.5v6.5c0 5 3.4 9.4 8 10.5 4.6-1.1 8-5.5 8-10.5V5.5Z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+            <span class="nav-label-wrap"><span class="nav-label">Privacy</span></span>
+          </a>
+          <a
+            class="nav-link is-active"
+            href="refunds.html"
+            aria-label="Refunds"
+            aria-current="page"
+            data-tooltip="Refunds"
+          >
+            <svg class="icon nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+              <path d="M3 3v5h5" />
+            </svg>
+            <span class="nav-label-wrap"><span class="nav-label">Refunds</span></span>
+          </a>
+        </nav>
+        <a
+          class="contact-link"
+          href="https://t.me/cnddev"
+          target="_blank"
+          rel="noopener"
+          aria-label="Let’s talk on Telegram"
+        >
+          <span class="contact-label">Let’s talk</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 18 18 6M6 6h12v12" />
+          </svg>
+        </a>
+      </div>
+    </header>
+    <main id="content" class="legal-shell container">
+      <div class="legal-header">
+        <div class="legal-header-actions">
+          <a class="back-shop" href="index.html">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19 12H5m6-6-6 6 6 6" />
+            </svg>
+            Back to shop
+          </a>
+          <a
+            class="button button-primary legal-cta"
+            href="https://t.me/cnddev"
+            target="_blank"
+            rel="noopener"
+          >
+            Ask @cnddev
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 18 18 6M6 6h12v12" />
+            </svg>
+          </a>
+        </div>
+        <h1>Refund &amp; Withdrawal Policy</h1>
+        <p class="legal-meta">
+          Last updated: <span data-year>2026</span> · Two regimes:
+          <strong>ready-made products</strong> vs <strong>custom projects &amp; services</strong>
+        </p>
+      </div>
+      <div class="legal-grid">
+        <nav class="legal-toc" aria-label="Sections">
+          <span class="legal-toc-title">On this page</span>
+          <a href="#sec-1">1. Two regimes</a>
+          <a href="#sec-2">2. Ready-made products</a>
+          <a href="#sec-3">3. Custom projects</a>
+          <a href="#sec-4">4. Defective deliverables</a>
+          <a href="#sec-5">5. How to request</a>
+          <a href="#sec-6">6. Not refundable</a>
+          <a href="#sec-7">7. Disputes</a>
+        </nav>
+        <div class="legal-body">
+          <div class="legal-note" lang="cs">
+            <p>
+              <strong>Shrnutí (čeština):</strong> Hotové produkty z regálu (digitální obsah,
+              zdrojový kód) jsou <strong>po doručení nevratné</strong> — soubory nelze smazat z
+              druhé strany. <strong>Zakázkové projekty a služby vratné jsou</strong>: pokud ještě
+              nezačaly, vracíme plnou cenu; pokud začaly, vracíme poměrnou část za neprovedenou
+              práci. Spotřebitelské právo odstoupit do 14 dnů u digitálního obsahu dodaného s vaším
+              souhlasem zaniká (§ 1837 písm. l) občanského zákoníku).
+            </p>
+          </div>
 
-<header class="site-header">
-  <div class="container header-inner">
-    <a class="brand" href="index.html">
-      <span class="brand-glyph" aria-hidden="true"></span>
-      <span class="brand-name">CND_SHOP</span>
-    </a>
-    <nav class="header-nav" aria-label="Main">
-      <a class="btn btn--accent btn--small" href="https://t.me/cnddev" target="_blank" rel="noopener">
-        <span class="btn-label">@cnddev</span>
-        <span class="btn-label btn-label--clone" aria-hidden="true">@cnddev →</span>
-      </a>
-    </nav>
-  </div>
-</header>
+          <h2 id="sec-1">1. Two regimes, clearly separated</h2>
+          <ul>
+            <li>
+              <strong>Ready-made products</strong> (“shelf” items on the shop page — Noctis,
+              Blackwell, Mimesis, Kataxis and similar, already built and sold as-is): delivered as
+              files; see section 2.
+            </li>
+            <li>
+              <strong>Custom projects &amp; services</strong> (development, research, analysis done
+              to order): see section 3.
+            </li>
+          </ul>
 
-<main id="content" class="legal">
-  <a class="back-shop" href="index.html">← back to the shop</a>
-  <h1>Refund &amp; Withdrawal Policy</h1>
-  <p class="legal-meta">Last updated: <span data-year>2026</span> · Two regimes: <strong>ready-made products</strong> vs <strong>custom projects &amp; services</strong></p>
+          <h2 id="sec-2">2. Ready-made products: non-refundable after delivery</h2>
+          <p>
+            Ready-made digital products are <strong>not refundable after delivery</strong>. The
+            reason is simple: once the files are sent, they cannot be recalled or reliably deleted
+            from the buyer’s side — a “change of mind” refund would leave us with no way to take the
+            product back. Accordingly:
+          </p>
+          <ul>
+            <li>
+              Before sending files we ask for your express consent that immediate delivery starts
+              and that the EU 14-day withdrawal right ends once delivery begins (§ 1837 písm. l) of
+              the Czech Civil Code).
+            </li>
+            <li>
+              After files have been delivered following that consent,
+              <strong>no refunds are granted for change of mind</strong>.
+            </li>
+            <li>
+              If you change your mind <em>before</em> the files are sent, we simply do not send them
+              and refund the full amount.
+            </li>
+            <li>
+              The <strong>only</strong> post-delivery refund for a ready-made product is when it is
+              defective or does not match its product-page description (section 4).
+            </li>
+          </ul>
 
-  <div class="legal-note" lang="cs">
-    <p><strong>Shrnutí (čeština):</strong> Hotové produkty z regálu (digitální obsah, zdrojový kód) jsou <strong>po doručení nevratné</strong> — soubory nelze smazat z druhé strany. <strong>Zakázkové projekty a služby vratné jsou</strong>: pokud ještě nezačaly, vracíme plnou cenu; pokud začaly, vracíme poměrnou část za neprovedenou práci. Spotřebitelské právo odstoupit do 14 dnů u digitálního obsahu dodaného s vaším souhlasem zaniká (§ 1837 písm. l) občanského zákoníku).</p>
-  </div>
+          <h2 id="sec-3">3. Custom projects &amp; services: refundable</h2>
+          <p>
+            Custom work is a service contract, and it <strong>remains refundable</strong> under
+            these rules:
+          </p>
+          <ul>
+            <li><strong>Work not started:</strong> full refund — just cancel in the chat.</li>
+            <li>
+              <strong>Work in progress:</strong> you may stop at any time. We refund the
+              <strong>proportionate part for the work not yet performed</strong> (you pay only for
+              the work actually done up to that point).
+            </li>
+            <li>
+              <strong>Delivered custom project:</strong> you may still request a refund within the
+              14-day window — unlike shelf products, custom work is refundable. We process it
+              case-by-case and may deduct only the proportionate value of the work performed (files
+              already delivered do not block a refund by themselves).
+            </li>
+            <li>
+              Scope, price and delivery terms are agreed in the chat before work starts; that
+              agreement defines what “per specification” means.
+            </li>
+          </ul>
 
-  <h2>1. Two regimes, clearly separated</h2>
-  <ul>
-    <li><strong>Ready-made products</strong> (“shelf” items on the shop page — Noctis, Blackwell, Mimesis, Kataxis and similar, already built and sold as-is): delivered as files; see section 2.</li>
-    <li><strong>Custom projects &amp; services</strong> (development, research, analysis done to order): see section 3.</li>
-  </ul>
+          <h2 id="sec-4">4. Defective or not-as-described deliverables (both regimes)</h2>
+          <p>
+            If what you receive does not match what was promised (missing core files, unusable as
+            described, custom build not matching the agreed specification), we will first
+            <strong>fix or re-deliver</strong> it; if that is not possible within a reasonable time,
+            you receive a <strong>full refund</strong>. This is in addition to, not instead of, your
+            statutory rights.
+          </p>
 
-  <h2>2. Ready-made products: non-refundable after delivery</h2>
-  <p>Ready-made digital products are <strong>not refundable after delivery</strong>. The reason is simple: once the files are sent, they cannot be recalled or reliably deleted from the buyer’s side — a “change of mind” refund would leave us with no way to take the product back. Accordingly:</p>
-  <ul>
-    <li>Before sending files we ask for your express consent that immediate delivery starts and that the EU 14-day withdrawal right ends once delivery begins (§ 1837 písm. l) of the Czech Civil Code).</li>
-    <li>After files have been delivered following that consent, <strong>no refunds are granted for change of mind</strong>.</li>
-    <li>If you change your mind <em>before</em> the files are sent, we simply do not send them and refund the full amount.</li>
-    <li>The <strong>only</strong> post-delivery refund for a ready-made product is when it is defective or does not match its product-page description (section 4).</li>
-  </ul>
+          <h2 id="sec-5">5. How to request a refund or withdrawal</h2>
+          <p>
+            Send an unambiguous statement by any means — a Telegram message or an e-mail is enough.
+            You may use this template:
+          </p>
+          <div class="legal-box">
+            <p lang="en">
+              <strong>EN:</strong> “To CND Shop — I request a refund / withdraw from my contract
+              for: [product or project, order date]. Reason (optional): [reason]. Name: [your name].
+              Contact: [your Telegram/e-mail]. Date: [date].”
+            </p>
+            <p lang="cs">
+              <strong>CZ:</strong> „Oznamuji, že odstupuji od smlouvy / žádám o vrácení platby za:
+              [produkt/zakázka, datum]. Jméno: [jméno]. Kontakt: [Telegram/e-mail]. Datum: [datum].“
+            </p>
+          </div>
+          <p>
+            Send it to <span data-legal="email"></span> or <span data-legal="tg"></span>. We confirm
+            receipt immediately. For valid refunds we reimburse within <strong>14 days</strong>
+            using the same payment method, with no fees.
+          </p>
 
-  <h2>3. Custom projects &amp; services: refundable</h2>
-  <p>Custom work is a service contract, and it <strong>remains refundable</strong> under these rules:</p>
-  <ul>
-    <li><strong>Work not started:</strong> full refund — just cancel in the chat.</li>
-    <li><strong>Work in progress:</strong> you may stop at any time. We refund the <strong>proportionate part for the work not yet performed</strong> (you pay only for the work actually done up to that point).</li>
-    <li><strong>Delivered custom project:</strong> you may still request a refund within the 14-day window — unlike shelf products, custom work is refundable. We process it case-by-case and may deduct only the proportionate value of the work performed (files already delivered do not block a refund by themselves).</li>
-    <li>Scope, price and delivery terms are agreed in the chat before work starts; that agreement defines what “per specification” means.</li>
-  </ul>
+          <h2 id="sec-6">6. What is not refundable</h2>
+          <ul>
+            <li>
+              Ready-made digital products after delivery (files cannot be recalled) — except when
+              defective or not as described (section 4).
+            </li>
+            <li>
+              Work already performed on a custom project (only the unperformed portion is refunded;
+              the performed portion is not).
+            </li>
+          </ul>
 
-  <h2>4. Defective or not-as-described deliverables (both regimes)</h2>
-  <p>If what you receive does not match what was promised (missing core files, unusable as described, custom build not matching the agreed specification), we will first <strong>fix or re-deliver</strong> it; if that is not possible within a reasonable time, you receive a <strong>full refund</strong>. This is in addition to, not instead of, your statutory rights.</p>
-
-  <h2>5. How to request a refund or withdrawal</h2>
-  <p>Send an unambiguous statement by any means — a Telegram message or an e-mail is enough. You may use this template:</p>
-  <div class="legal-box">
-    <p lang="en"><strong>EN:</strong> “To CND Shop — I request a refund / withdraw from my contract for: [product or project, order date]. Reason (optional): [reason]. Name: [your name]. Contact: [your Telegram/e-mail]. Date: [date].”</p>
-    <p lang="cs"><strong>CZ:</strong> „Oznamuji, že odstupuji od smlouvy / žádám o vrácení platby za: [produkt/zakázka, datum]. Jméno: [jméno]. Kontakt: [Telegram/e-mail]. Datum: [datum].“</p>
-  </div>
-  <p>Send it to <span data-legal="email"></span> or <span data-legal="tg"></span>. We confirm receipt immediately. For valid refunds we reimburse within <strong>14 days</strong> using the same payment method, with no fees.</p>
-
-  <h2>6. What is not refundable</h2>
-  <ul>
-    <li>Ready-made digital products after delivery (files cannot be recalled) — except when defective or not as described (section 4).</li>
-    <li>Work already performed on a custom project (only the unperformed portion is refunded; the performed portion is not).</li>
-  </ul>
-
-  <h2>7. Disputes</h2>
-  <p>Contact us first — we answer fast. EU consumers may use the EU ODR platform (<a href="https://ec.europa.eu/consumers/odr" rel="noopener" target="_blank">ec.europa.eu/consumers/odr</a>); Czech consumers may contact the Czech Trade Inspection Authority (<a href="https://www.coi.cz" rel="noopener" target="_blank">coi.cz</a>) for out-of-court resolution.</p>
-</main>
-
-<footer class="site-footer">
-  <div class="container footer-inner">
-    <div class="footer-brand"><span class="mono">CND_SHOP<span class="accent-text">.</span></span></div>
-    <div class="footer-links mono">
-      <a href="https://t.me/cnddev" target="_blank" rel="noopener">@cnddev</a>
-      <a href="https://github.com/alas-m" target="_blank" rel="noopener">github</a>
-    </div>
-    <p class="footer-copy mono dim">© <span data-year>2026</span> CND</p>
-  </div>
-  <div class="container">
-    <nav class="footer-legal mono" aria-label="Legal">
-      <a href="terms.html">Terms</a><span aria-hidden="true">·</span>
-      <a href="privacy.html">Privacy</a><span aria-hidden="true">·</span>
-      <a href="refunds.html">Refund policy</a>
-      <a href="index.html" class="footer-legal-note">← back to shop</a>
-    </nav>
-  </div>
-</footer>
-
-<script src="js/legal.js"></script>
-</body>
+          <h2 id="sec-7">7. Disputes</h2>
+          <p>
+            Contact us first — we answer fast. EU consumers may use the EU ODR platform (<a
+              href="https://ec.europa.eu/consumers/odr"
+              rel="noopener"
+              target="_blank"
+              >ec.europa.eu/consumers/odr</a
+            >); Czech consumers may contact the Czech Trade Inspection Authority (<a
+              href="https://www.coi.cz"
+              rel="noopener"
+              target="_blank"
+              >coi.cz</a
+            >) for out-of-court resolution.
+          </p>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer container">
+      <div class="footer-top">
+        <a class="brand" href="index.html" aria-label="CND SHOP home">
+          <picture class="brand-symbol">
+            <source srcset="assets/logo-mark.webp" type="image/webp" />
+            <img src="assets/logo-mark.png" width="34" height="34" alt="" decoding="async" />
+          </picture>
+          <span class="brand-wordmark">CND<span class="brand-shop">SHOP</span></span>
+        </a>
+        <p>Independent software. Source included.</p>
+        <a class="text-link" href="https://t.me/cnddev" target="_blank" rel="noopener">
+          @cnddev
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 18 18 6M6 6h12v12" />
+          </svg>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> CND</span>
+        <nav aria-label="Legal">
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="refunds.html" aria-current="page">Refunds</a>
+        </nav>
+        <a href="index.html">Back to shop →</a>
+      </div>
+    </footer>
+  </body>
 </html>
